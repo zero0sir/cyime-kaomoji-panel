@@ -1,0 +1,15 @@
+id: com.rikka.cyime.plugin.jp_kaomoji_panel
+name: 流行顔文字
+icon: "顔"
+description: 为 CyIME 表情面板补充 Simeji 风格的流行颜文字：9 个分类（流行/笑・草/泣・ぴえん/照れ・推し/挨拶・日常/謝罪・焦り/怒・真顔/動物/驚き・応援），内置词库离线可用，另可联网同步在线词库。分类显示在 Emoji 页里。
+version: 0.1.0
+type: emoji
+activation: multi
+entry: main.lua
+minHostVersion: 1.15.75
+network:
+  allowCustomHosts: true
+capabilities:
+  emoji:
+    columns: 2
+    itemHeightDp: 44
